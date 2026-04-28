@@ -1,0 +1,7 @@
+{
+  "name": "CallOffCancer Redesign",
+  "description": "A world-class, modern, and high-performance redesign of the CallOffCancer initiative website, focusing on cancer awareness, radiotherapy access, and community support.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
